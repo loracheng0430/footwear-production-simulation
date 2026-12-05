@@ -2,8 +2,7 @@
 
 本專題以**合成資料**實作研究問題。攀鞋、上膠、貼合是示範工站。加工、換款、交期與成本皆為建模假設，未用於估計實際鞋廠績效。
 
-[閱讀程式與圖表（Notebook）](footwear_simulation_walkthrough.ipynb) · [閱讀四頁研究成果報告（PDF）](footwear_simulation/docs/footwear-simulation-report.pdf) · [查看模擬核心](footwear_simulation/footwear_sim/model.py) · [查看完整實驗結果](footwear_simulation/results/)
-
+[閱讀程式與圖表（Notebook）](footwear_simulation_walkthrough.ipynb) · [閱讀四頁研究成果報告（PDF）](footwear_simulation/docs/footwear-simulation-report.pdf) · [查看模擬核心](../footwear_simulation/footwear_sim/model.py) · [查看完整實驗結果](../footwear_simulation/results/)
 ## 示範結果
 
 模型依序模擬攀鞋、上膠與貼合。每班 50 批的情境下，將一個工站的加工時間縮短 10%，其餘條件固定。不同款式組合下，對整線產出最有影響的工站如下。
