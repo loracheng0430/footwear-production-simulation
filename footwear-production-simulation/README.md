@@ -2,7 +2,7 @@
 
 本專題以**合成資料**實作研究問題。攀鞋、上膠、貼合是示範工站。加工、換款、交期與成本皆為建模假設，未用於估計實際鞋廠績效。
 
-[閱讀四頁研究成果報告（PDF）](footwear-production-simulation/docs/footwear-simulation-report.pdf) · [查看模擬核心](footwear-production-simulation/footwear_sim/model.py) · [查看完整實驗結果](results/	footwear-production-simulation/results/)
+[閱讀四頁研究成果報告（PDF）](footwear-production-simulation/docs/footwear-simulation-report.pdf) · [查看模擬核心](footwear-production-simulation/footwear_sim/model.py) · [查看完整實驗結果](results/footwear-production-simulation/results/)
 
 ## 示範結果
 
