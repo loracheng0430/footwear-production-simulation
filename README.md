@@ -1,6 +1,6 @@
 # 少量多樣鞋類組裝線的動態瓶頸與投料決策模擬
 
-[四頁成果報告（PDF）](footwear_simulation/docs/footwear-simulation-report.pdf) · [實驗 Notebook](footwear_simulation_walkthrough.ipynb)
+[研究成果報告（PDF）](footwear_simulation/docs/footwear-simulation-report.pdf) · [實驗 Notebook](footwear_simulation_walkthrough.ipynb)
 
 在規劃鞋類組裝線的研究時，我想先弄清楚兩件事：同一班接到的鞋款數量相同，只改變到單順序，應該優先改善的工站會不會變？如果能更早看到各站的排隊狀況，現場該不該調整投料時間？
 
@@ -28,4 +28,4 @@ python -m unittest discover -s tests -v
 python -m footwear_sim.experiment --reps 120 --out results_rerun
 ```
 
-如需重生報告，可以從同一資料夾執行 `python scripts/make_report.py --summary results_rerun/summary.json` 產生可列印的 HTML。若要以程式輸出 PDF，可安裝 ReportLab 並執行 `python scripts/print_report.py --summary results_rerun/summary.json`。可用 `--regular-font`、`--bold-font` 指定支援繁體中文的 TrueType 字型。
+如需重生報告，可以從同一資料夾執行 `python scripts/make_report.py --summary results_rerun/summary.json --out results_rerun/report.html` 產生可列印的 HTML。若要以程式輸出 PDF，可安裝 ReportLab 並執行 `python scripts/print_report.py --summary results_rerun/summary.json --out results_rerun/report.pdf`。可用 `--regular-font`、`--bold-font` 指定支援繁體中文的 TrueType 字型。
